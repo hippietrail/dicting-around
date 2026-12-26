@@ -1,4 +1,4 @@
-![dicting-around banner](assets/banner.png)
+![dicting-around banner](assets/banner.jpg)
 
 # dicting-around
 
