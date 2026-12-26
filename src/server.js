@@ -137,6 +137,9 @@ app.get("/api/lookup", async (req, res) => {
         } else if (rules.complicatedMissingSelector && !document.querySelector(rules.complicatedMissingSelector)) {
           status = "complicated";
           statusReason = `Missing ${rules.complicatedMissingSelector}`;
+        } else if (rules.complicatedSelector && document.querySelector(rules.complicatedSelector)) {
+          status = "complicated";
+          statusReason = `Matched ${rules.complicatedSelector}`;
         }
 
         // Normalize AHD Private Use Area (PUA) stress glyphs to standard Unicode

@@ -9,7 +9,7 @@
 - [x] **En-dash compounds (`U+2013`)** (`mix–up`)
 - [x] **Typewriter vs. typographical apostrophes** (`o'clock` vs `o’clock`) — *re-test `don't` / `don’t`*
 - [x] **Mixed / camel-case proper terms** (`HeLa`) — *re-test `iPhone`, `McCarthy`*
-- [x] **Multi-homograph entries** (verifying whether primary entry vs. `_1`/`_2` or `_n`/`_v` loads, e.g. `row`, `set`)
+- [x] **Multi-homograph entries** (`set` verb-first, `tank` noun-first)
 
 ## Findings Log
 - **`dog` (simple lemma):**
@@ -39,3 +39,6 @@
 - **`mix–up` (en-dash `U+2013`):**
   - **Britannica, Cambridge, M-W, OED, Oxford Learner's:** Normalized `–` -> `-` natively (`Oxford Learner's` treated `–` as space and landed on `_1` phrasal verb).
   - **AHD, Chambers, Longman:** Failed on raw `U+2013` (`Chambers` left `#fullsearchresults` empty); fixed via `buildUrl()` normalization.
+- **`set` & `tank` (multi-homograph ordering & layout):**
+  - **Ordering:** Every dictionary ordered `set` starting with **verb** (`set¹` / `set_1`) and `tank` starting with **noun** (`tank¹` / `tank_1`).
+  - **Single-page vs. split-page:** AHD, Britannica, Cambridge, Chambers, Longman, and M-W stack all POS homographs on one page; **Oxford Learner's** splits POS across separate URLs (`tank_1` = noun, linking to `tank` verb under *Other results*); **OED** lists all historical senses in search preview (`.simpleResultsLeft`).
