@@ -103,7 +103,7 @@ export const dictionaries = [
     noQuery: true,
     accent: "#003049",
     entrySelector: ".dictentry",
-    removeSelectors: [".am-ad", ".responsive_hide_on_smartphone"],
+    removeSelectors: [".am-ad", ".responsive_hide_on_smartphone", ".topics_container", ".dictname"],
     quirks: {
       spaceEncoding: "-",
       apostropheEncoding: "-",
