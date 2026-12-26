@@ -31,7 +31,7 @@ bunx playwright install chromium
 bun --watch src/server.js
 ```
 
-Open 🚨 localhost port 3000 🚨 in your browser.
+Open http://localhost:3000 in your browser.
 
 ### Optional Flags & Tools
 * **Visible browser (for OED login or Cloudflare challenges):** `bun --watch src/server.js --visible`

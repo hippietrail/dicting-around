@@ -150,7 +150,7 @@ export const dictionaries = [
       hypotheses: ["Inspect direct entry redirect when logged in"],
     },
     statusRules: {
-      complicatedUrlIncludes: "tl=true",
+      complicatedSelector: ".simpleResultsLeft",
     },
   },
   {
@@ -160,7 +160,7 @@ export const dictionaries = [
     queryParams: { q: "" },
     accent: "#004b87",
     entrySelector: "#entryContent",
-    removeSelectors: [".responsive_display_on_smartphone", "#ox-header", "#ox-footer"],
+    removeSelectors: [".responsive_display_on_smartphone", "#ox-header", "#ox-footer", ".see-more", ".dictlink"],
     quirks: {
       spaceEncoding: "+",
       apostropheEncoding: "'",
