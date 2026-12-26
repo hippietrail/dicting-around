@@ -1,0 +1,13 @@
+{
+  "name": "dicting-around",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "bun": "bun run src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "playwright": "^1.49.0"
+  }
+}

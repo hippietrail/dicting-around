@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dicting-around</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">dicting-around</div>
+    <div class="search-box">
+      <input id="word-input" type="text" placeholder="Look up a word (e.g. mixup, barded)..." autofocus />
+      <button class="primary" id="search-btn">Search</button>
+    </div>
+    <div class="header-controls">
+      <button id="dev-btn" title="Show redirect chain & dictionary quirks">Dev</button>
+      <button id="split-audit-btn" title="View Parsed and Full Page side-by-side for the current dictionary">Parsed | Full</button>
+      <button id="split-compare-btn" title="Compare two different dictionaries side-by-side">Compare Dicts</button>
+    </div>
+  </header>
+
+  <nav id="tabs"></nav>
+  <section id="dev-drawer" class="dev-drawer hidden"></section>
+
+  <main>
+    <section class="pane" id="pane-primary">
+      <div class="pane-bar">
+        <span class="pane-title" id="primary-title">Select a dictionary</span>
+        <span class="status-pill" id="primary-status">Ready</span>
+        <span class="pane-url" id="primary-url"></span>
+        <button id="primary-mode-btn">Parsed</button>
+        <button id="primary-refresh-btn" title="Bypass cache">↻</button>
+        <a id="primary-open-link" href="#" target="_blank"><button type="button">↗ Open</button></a>
+      </div>
+      <iframe class="entry-frame" id="primary-frame" sandbox="allow-same-origin"></iframe>
+    </section>
+
+    <section class="pane hidden" id="pane-secondary">
+      <div class="pane-bar">
+        <span class="pane-title hidden" id="secondary-title"></span>
+        <select id="secondary-select"></select>
+        <span class="status-pill" id="secondary-status">Ready</span>
+        <span class="pane-url" id="secondary-url"></span>
+        <button id="secondary-mode-btn">Parsed</button>
+        <a id="secondary-open-link" href="#" target="_blank"><button type="button">↗ Open</button></a>
+      </div>
+      <iframe class="entry-frame" id="secondary-frame" sandbox="allow-same-origin"></iframe>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
